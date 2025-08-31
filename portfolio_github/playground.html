@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Playground | Sepideh</title>
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/playground.css" />
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo">Sepideh<span>•Dev</span></a>
+    </div>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="playground.html">Playground</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="backdrop" id="backdrop" hidden></div>
+  </header>
+
+  <main class="container">
+    <header class="pg-head">
+      <h1>Playground</h1>
+      
+    </header>
+
+    <section class="cards" id="appCards" aria-live="polite">
+      <article class="card" data-tags="health" id="bmi">
+        <header><h3>Smart BMI</h3></header>
+        <div class="card-body">
+          <form class="grid" id="bmiForm">
+            <label>Height (cm)
+              <input type="number" id="heightCm" min="50" max="250" placeholder="e.g., 165" required />
+            </label>
+            <label>Weight (kg)
+              <input type="number" id="weightKg" min="20" max="250" placeholder="e.g., 58" required />
+            </label>
+            <button type="submit" class="btn small">Calculate</button>
+          </form>
+          <p id="bmiResult" class="result" aria-live="polite"></p>
+        </div>
+        
+      </article>
+
+      <article class="card" data-tags="fun" id="movie">
+        <header><h3>Movie Explorer</h3></header>
+        <div class="card-body">
+          <p>Search and pagination using OMDb. </p>
+          <a class="btn small outline" href="https://sepidehomdb.netlify.app/" aria-disabled="true" target="_blank">Live Demo </a>
+        </div>
+        
+      </article>
+
+      <article class="card" data-tags="productivity" id="checklist">
+        <header><h3>Checklist → PDF</h3></header>
+        <div class="card-body">
+          <p>Daily checklist with interactive PDF export.</p>
+			<a class="btn small outline" href="https://sepidehchecklist.netlify.app/" aria-disabled="true" target="_blank"> Live Demo </a>
+        </div>
+        
+      </article>
+    </section>
+<!--
+    <aside class="progress">
+      <h4>My Progress</h4>
+      <ul id="myBadges" aria-live="polite"></ul>
+    </aside>
+-->
+	  
+  </main>
+
+  <footer class="site-footer">
+    <small> © <span id="year"></span> Sepideh Youssefi — All rights reserved.</small>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/playground.js" defer></script>
+</body>
+</html>

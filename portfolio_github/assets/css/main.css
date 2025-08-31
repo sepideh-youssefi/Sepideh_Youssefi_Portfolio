@@ -1,0 +1,140 @@
+/* Base styles and variables */
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --accent: #7c3aed;
+  --border: #bcbdbf;
+  --card: #f8fafc;
+  --radius: 16px;
+  --shadow: 0 8px 24px rgba(0,0,0,.08);
+  --container: 1024px;
+}
+[data-theme="dark"]{
+  --bg:#0b0f17; --fg:#e5e7eb; --muted:#94a3b8; --border:#2f3747; --card:#111827;
+  --primary:#638cbd; --accent:#9ca7ef;
+}
+[data-theme="royal"]{
+  --bg:#202850; --fg:#e9e9ff; --muted:#b9c2ff; --border:#3c4987; --card:#3a437a;
+  --primary:#908be8; --accent:#b388ff;
+}
+html,body{height:100%;}
+body{
+  margin:0; padding:0; background:var(--bg); color:var(--fg);
+  font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto;
+}
+img{max-width:100%; height:auto; display:block;}
+a{color:var(--primary); text-decoration:none;}
+a:hover{ text-shadow: 0.5px 0.5px 0.5px darkgray;}
+.container{width:95%; max-width:var(--container); margin-inline:auto; margin-bottom: 2rem;}
+.btn{
+  display:inline-block; padding:.8rem 1.2rem; border-radius:999px;
+  background:var(--primary); color:white; box-shadow:var(--shadow);
+  border:1px solid transparent; transition:.2s;
+}
+
+.btn.outline{background:transparent; color:var(--primary); border-color:var(--primary);}
+.btn.ghost{background:transparent; border:1px dashed var(--border); color:var(--fg);}
+.btn.small{padding:.5rem .9rem; font-size:.9rem;}
+.site-header{ z-index:100; 
+  position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--border);
+  display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:1rem;
+  padding:.6rem 2.5%;
+}
+.brand .logo{font-weight:800; letter-spacing:.5px;}
+.brand .logo span{color:var(--accent);}
+.hamburger{ position:relative; z-index:101; 
+  margin-left:auto; width:42px; height:36px; border:0; background:transparent; cursor:pointer; position:relative;
+}
+.hamburger span{
+  position:absolute; left:6px; right:6px; height:3px; background:var(--fg); border-radius:2px; transition:.25s;
+}
+.hamburger span:nth-child(1){top:8px;}
+.hamburger span:nth-child(2){top:16px;}
+.hamburger span:nth-child(3){top:24px;}
+.hamburger.active span:nth-child(1){transform:translateY(8px) rotate(45deg);}
+.hamburger.active span:nth-child(2){opacity:0;}
+.hamburger.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg);}
+.site-nav{ z-index:120; position:fixed; top:60px; right:0; width:min(320px, 85vw); background:var(--card);
+  border-left:1px solid var(--border); border-bottom:1px solid var(--border); box-shadow:var(--shadow);
+  transform:translateX(100%); transition:.25s; max-height:calc(100dvh - 60px); overflow:auto;
+}
+.site-nav.open{transform:none;}
+.nav-links{list-style:none; margin:0; padding:1rem;}
+.nav-links > li{margin:.25rem 0;}
+.nav-links a{display:block; padding:.7rem .9rem; border-radius:.8rem;}
+.nav-links a.active, .nav-links a:hover{background:rgba(127,127,255,.1); color: var(--fg);}
+.has-sub > .sub{list-style:none; margin:.3rem 0 .6rem 0; padding-left:1rem; border-left:2px dashed var(--border);}
+.backdrop{ z-index:90; 
+  position:fixed; inset:60px 0 0 0; background:rgba(0,0,0,.25); backdrop-filter:blur(1px);
+}
+.theme-toggle{ position:relative; z-index:101; 
+  justify-self:end; width:40px; height:40px; border-radius:50%;
+  border:1px solid var(--border); background:var(--card); cursor:pointer;
+}
+.hero{padding:3rem 0; text-align:center;}
+.features{display:grid; gap:1rem; grid-template-columns:repeat(3,1fr); margin:2rem 0;}
+.features article{background:var(--card); border:1px solid var(--border); padding:1rem; border-radius:var(--radius); box-shadow:var(--shadow);}
+.site-footer{border-top:1px solid var(--border); padding:1rem 2.5%; text-align:center; color:var(--muted);}
+
+
+.project {
+	margin: 2rem;
+	padding: 2rem;
+  border: 1px solid var(--fg);
+	border-radius: 20px;
+	width: 70%;
+}
+
+.note{
+	font-size: 70%;
+}
+
+
+.profile{
+	font-size: 1.3rem;
+}
+
+
+.profile img{
+	height: 12rem;
+	background-color: var(--muted);
+	padding: 0.2rem;
+	border: 1.3px solid var(--fg);
+	float: left;
+	position: relative;
+	margin-right: 2rem;
+	
+}
+
+.mailto img{
+	width: 28rem;
+	transition: all 0.4s ease;
+	position: relative;
+	top: 0;
+	left: -3rem;
+}
+
+.mailto img:hover{
+	 transform: scale(1.1);
+}
+
+.abou-me{
+	max-width: 48rem;
+	margin-bottom: 2rem;
+	text-align: justify;
+}
+
+
+
+
+@media (max-width: 900px){
+  .features{grid-template-columns:1fr 1fr;}
+}
+@media (max-width: 767px){
+  .features{grid-template-columns:1fr;}
+}
+@media (max-width: 479px){
+  .btn{width:100%; text-align:center;}
+}

@@ -1,0 +1,21 @@
+.pg-head{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin:1.5rem 0;}
+.chip{
+  padding:.5rem .9rem; border:1px solid var(--border); border-radius:999px; background:var(--card); cursor:pointer;
+}
+.chip[aria-pressed="true"]{outline:2px solid var(--primary);}
+.cards{display:grid; grid-template-columns:repeat(3, 1fr); gap:1rem; margin-bottom:2rem;}
+.card{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow);
+  display:flex; flex-direction:column; padding:1rem;
+}
+.card header h3{margin:0 0 .5rem;}
+.card .grid{display:grid; grid-template-columns:1fr 1fr auto; gap:.6rem; align-items:end;}
+.card .result{margin-top:.6rem; font-weight:600;}
+.card-foot{margin-top:auto; display:flex; justify-content:flex-end;}
+.progress{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1rem; box-shadow:var(--shadow);
+  margin: 0 0 2rem 0;
+}
+@media (max-width:900px){ .cards{grid-template-columns:1fr 1fr;} }
+@media (max-width:767px){ .card .grid{grid-template-columns:1fr;} }
+@media (max-width:479px){ .cards{grid-template-columns:1fr;} }

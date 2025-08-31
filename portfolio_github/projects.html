@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects | Sepideh</title>
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="brand"><a href="index.html" class="logo">Sepideh<span>•Dev</span></a></div>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="playground.html">Playground</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="backdrop" id="backdrop" hidden></div>
+  </header>
+
+  <main class="container">
+    <h1>Projects</h1>
+    <section class="project-grid">
+		
+		<article class="project">
+			<h3> Restaurant Website Design </h3> <span class="note"> (Source on GitHub: Private)</span>
+			<p> A clean, responsive design that brings flavor and style. </p>
+			
+			<div class="actions">
+			  <a class="btn small" href="https://sepidehrestaurant.netlify.app/" aria-disabled="true" target="_blank"> Live Demo </a> 
+			</div>
+      	</article>
+		
+		
+      <article class="project">
+        <h3>Movie Search (OMDb)</h3> 
+		 <h3> Restaurant Website Design </h3> <span class="note"> (Source on GitHub: Private)</span>
+        <p>Search movies with pagination, local bookmarks, and side-by-side comparison.</p>
+        <div class="actions">
+          <a class="btn small" href="https://sepidehomdb.netlify.app/" aria-disabled="true" target="_blank">Live Demo</a>
+          
+        </div>
+      </article>
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small> © <span id="year"></span> Sepideh Youssefi — All rights reserved.</small>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
